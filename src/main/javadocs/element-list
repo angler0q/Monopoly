@@ -1,0 +1,14 @@
+unnamed package
+logic.cards
+logic.event
+logic.exeptions
+logic.factory
+logic.model
+logic.service
+logic.tiles
+patterns.command
+patterns.mvp.model
+patterns.mvp.presenter
+patterns.mvp.view
+patterns.observer
+patterns.state
